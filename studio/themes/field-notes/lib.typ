@@ -91,7 +91,7 @@
   ]
   if img-path != none {
     place(bottom + left, dx: 18mm, dy: -16mm)[
-      #box(width: 204mm, height: 96mm, radius: 1.5mm, clip: true, stroke: 0.5pt + LINE)[
+      #box(width: 204mm, height: 88mm, radius: 1.5mm, clip: true, stroke: 0.5pt + LINE)[
         #image(img-path, width: 100%, height: 100%, fit: "cover")
       ]
     ]

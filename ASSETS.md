@@ -17,3 +17,4 @@ All visual assets stored in this repository are lightweight, dark-mode-friendly,
 | `starter/weekend-field-notes/figures/fig-01-harbor.svg` | Starter demo art | Original geometric SVG authored for Vibe Book starter | CC0 1.0 |
 | `starter/weekend-field-notes/figures/fig-02-ridge.svg` | Starter demo art | Original geometric SVG authored for Vibe Book starter | CC0 1.0 |
 | `starter/weekend-field-notes/figures/fig-03-lighthouse.svg` | Starter demo art | Original geometric SVG authored for Vibe Book starter | CC0 1.0 |
+| `starter/assets/starter-preview.jpg` | Starter spread preview | Rendered from compiled `starter/weekend-field-notes/book.typ` | CC0 1.0 |

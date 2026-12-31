@@ -1,5 +1,7 @@
 # Starter Book: Weekend Field Notes
 
+![Starter Book Preview](../assets/starter-preview.jpg)
+
 A minimal, 100% self-contained **Vibe Book** starter using the brand-free `field-notes` landscape theme (`240 × 180 mm`).
 
 ## Build in 10 Seconds

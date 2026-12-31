@@ -100,6 +100,8 @@ vibebook release
 
 ## 仓库导览
 
+![Vibe Book 极简样书预览 —— Weekend Field Notes](starter/assets/starter-preview.jpg)
+
 ```text
 vibe-book/
 ├── showcase/                 # 旗舰展品：《柴火基地车车长日记》制造过程深度解剖

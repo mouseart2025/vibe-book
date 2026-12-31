@@ -100,6 +100,8 @@ vibebook release
 
 ## Repository Map
 
+![Vibe Book Starter Preview — Weekend Field Notes](starter/assets/starter-preview.jpg)
+
 ```text
 vibe-book/
 ├── showcase/                 # Living showcase: making-of anatomy of MCV Captain's Diary
