@@ -71,7 +71,14 @@
   }
 }
 
-#let cover-page(title: "", subtitle: "", meta: "", cover-img: none) = {
+#let resolve-asset(asset-root, p) = {
+  if p == none or p == "" { none }
+  else if p.starts-with("/") { p }
+  else { asset-root + p }
+}
+
+#let cover-page(title: "", subtitle: "", meta: "", cover-img: none, asset-root: "/") = {
+  let img-path = resolve-asset(asset-root, cover-img)
   set page(margin: 0mm, fill: PAPER)
   place(top + left, dx: 18mm, dy: 18mm)[
     #box(fill: ACCENT, width: 10mm, height: 1.8mm)
@@ -82,18 +89,19 @@
     #v(4mm)
     #text(size: 8pt, fill: ACCENT, weight: "bold", meta)
   ]
-  if cover-img != none {
+  if img-path != none {
     place(bottom + left, dx: 18mm, dy: -16mm)[
       #box(width: 204mm, height: 96mm, radius: 1.5mm, clip: true, stroke: 0.5pt + LINE)[
-        #image(cover-img, width: 100%, height: 100%, fit: "cover")
+        #image(img-path, width: 100%, height: 100%, fit: "cover")
       ]
     ]
   }
-  pagebreak()
+  pagebreak(weak: true)
 }
 
-#let entry-page(entry) = {
+#let entry-page(entry, asset-root: "/") = {
   let fig = if "figures" in entry and entry.figures.len() > 0 { entry.figures.at(0) } else { none }
+  let img-path = if fig != none { resolve-asset(asset-root, fig.src) } else { none }
   grid(
     columns: (100mm, 10mm, 100mm),
     [
@@ -119,9 +127,9 @@
     ],
     [],
     [
-      #if fig != none [
+      #if fig != none and img-path != none [
         #box(width: 100mm, height: 112mm, radius: 1.5mm, clip: true, stroke: 0.5pt + LINE)[
-          #image(fig.src, width: 100%, height: 100%, fit: if fig.at("keep_full", default: false) { "contain" } else { "cover" })
+          #image(img-path, width: 100%, height: 100%, fit: if fig.at("keep_full", default: false) { "contain" } else { "cover" })
         ]
         #v(3mm)
         #text(size: 7.5pt, fill: MUTED)[
@@ -130,5 +138,5 @@
       ]
     ],
   )
-  pagebreak()
+  pagebreak(weak: true)
 }
