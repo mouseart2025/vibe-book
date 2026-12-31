@@ -1,0 +1,21 @@
+# Build & proof artifacts
+build/
+dist/
+proofs/
+*.pdf
+!starter/assets/*.jpg
+!docs/assets/*.jpg
+!showcase/assets/*.jpg
+
+# Raw private archives (never commit large source archives)
+data/
+raw/
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+.env
+.env.*

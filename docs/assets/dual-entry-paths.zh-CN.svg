@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Vibe Book 两种上手方式">
+  <defs>
+    <style>
+      .bg { fill: #FFFDF6; stroke: #E6E0D4; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 20px; font-weight: 700; fill: #1A1A1A; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #6B655E; }
+      .panel { fill: #FFFFFF; stroke: #E4DDD0; stroke-width: 1.3; }
+      .badge-a { fill: #E84047; }
+      .badge-b { fill: #1A1A1A; }
+      .badge-text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .panel-title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 17px; font-weight: 700; fill: #1A1A1A; }
+      .panel-desc { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; fill: #5C5852; }
+      .step-box { fill: #FAF7F0; stroke: #E6DFD2; stroke-width: 1; }
+      .step-num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; fill: #E84047; }
+      .step-title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #1A1A1A; }
+      .step-sub { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #5C5852; }
+      .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #1A1A1A; }
+      .shared { fill: #FEF9E2; stroke: #EBD882; stroke-width: 1.2; }
+      .shared-text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 12.5px; font-weight: 600; fill: #5A4700; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="438" rx="16" class="bg"/>
+  <text x="36" y="42" class="title">两种上手入口，共享同一套专业造书底座</text>
+  <text x="36" y="64" class="subtitle">你可以像艺术总监一样直接和 AI 对话做书，也可以用命令行把它接入自己的出版流水线</text>
+
+  <!-- Path A -->
+  <g transform="translate(36, 88)">
+    <rect width="548" height="278" rx="14" class="panel"/>
+    <rect x="20" y="20" width="128" height="24" rx="12" class="badge-a"/>
+    <text x="34" y="36" class="badge-text">方式 A · 给创作者</text>
+    <text x="20" y="68" class="panel-title">对话做书（Agent-First，零命令行门槛）</text>
+    <text x="20" y="88" class="panel-desc">适合摄影师、老师、旅行者与社群主理人，专注内容与审美</text>
+
+    <rect x="20" y="106" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="126" class="step-num">01</text>
+    <text x="60" y="126" class="step-title">把笔记和照片放进 starter/ 目录</text>
+    <text x="60" y="143" class="step-sub">Markdown 文稿与原始照片只读存放，不破坏原始记录</text>
+
+    <rect x="20" y="160" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="180" class="step-num">02</text>
+    <text x="60" y="180" class="step-title">把 craft/AGENTS.md 交给你的 AI 助手</text>
+    <text x="60" y="197" class="step-sub">“帮我盘点这批素材，用横版画册主题出第一版 PDF 和印样。”</text>
+
+    <rect x="20" y="214" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="234" class="step-num">03</text>
+    <text x="60" y="234" class="step-title">看高分辨率印样，用自然语言提修改意见</text>
+    <text x="60" y="251" class="step-sub">“第 6 页合影焦距上移别切头，第 9 页图注精炼些，给我对照图。”</text>
+  </g>
+
+  <!-- Path B -->
+  <g transform="translate(616, 88)">
+    <rect width="548" height="278" rx="14" class="panel"/>
+    <rect x="20" y="20" width="142" height="24" rx="12" class="badge-b"/>
+    <text x="34" y="36" class="badge-text">方式 B · 给开发者</text>
+    <text x="20" y="68" class="panel-title">工程化出版（CLI-First，可复现与可定制）</text>
+    <text x="20" y="88" class="panel-desc">适合工程师、设计师与团队维护年鉴、手册与白皮书</text>
+
+    <rect x="20" y="106" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="126" class="step-num" style="fill:#1A1A1A;">01</text>
+    <text x="60" y="126" class="code">pipx install vibebook &amp;&amp; vibebook init my-book</text>
+    <text x="60" y="143" class="step-sub">一键初始化 book.yaml、数据契约与无品牌 Typst 主题</text>
+
+    <rect x="20" y="160" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="180" class="step-num" style="fill:#1A1A1A;">02</text>
+    <text x="60" y="180" class="code">vibebook build &amp;&amp; vibebook review &amp;&amp; vibebook proofs</text>
+    <text x="60" y="197" class="step-sub">编译 PDF、自动跑截断/PPI/链接体检，并渲染指定页印样</text>
+
+    <rect x="20" y="214" width="508" height="46" rx="8" class="step-box"/>
+    <text x="34" y="234" class="step-num" style="fill:#1A1A1A;">03</text>
+    <text x="60" y="234" class="code">vibebook diff prev.pdf curr.pdf &amp;&amp; vibebook release</text>
+    <text x="60" y="251" class="step-sub">按稳定图片 ID 做跨版本回归比对，并生成 SHA-256 发布指纹</text>
+  </g>
+
+  <!-- Shared Foundation -->
+  <rect x="36" y="382" width="1128" height="38" rx="10" class="shared"/>
+  <text x="600" y="406" text-anchor="middle" class="shared-text">两条路径底层完全打通 —— 共用 Typst 0.15 主题引擎 · JSON Schema 书稿契约 · 稳定图片 ID · 可回滚修改台账</text>
+</svg>

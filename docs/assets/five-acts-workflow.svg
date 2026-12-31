@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Vibe Book Five Acts of Bookmaking">
+  <defs>
+    <style>
+      .bg { fill: #FFFDF6; stroke: #E6E0D4; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #1A1A1A; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #6B655E; }
+      .lane-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; }
+      .card { fill: #FFFFFF; stroke: #E4DDD0; stroke-width: 1.2; }
+      .card-num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #E84047; }
+      .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #1A1A1A; }
+      .card-sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #5C5852; }
+      .pill-human { fill: #FFF0F0; stroke: #F4B8BA; stroke-width: 1; }
+      .pill-ai { fill: #FEF9E2; stroke: #EBD882; stroke-width: 1; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1A1A1A; }
+      .arrow { stroke: #C9C1B4; stroke-width: 2; fill: none; }
+      .arrow-head { fill: #C9C1B4; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="418" rx="16" class="bg"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="title">The Five Acts of Bookmaking</text>
+  <text x="36" y="64" class="subtitle">Human taste sets the direction · AI &amp; deterministic scripts guard quality across every revision</text>
+
+  <!-- Legend -->
+  <rect x="860" y="26" width="142" height="26" rx="13" class="pill-human"/>
+  <circle cx="876" cy="39" r="4" fill="#E84047"/>
+  <text x="886" y="43" class="pill-text">Human Direction</text>
+
+  <rect x="1014" y="26" width="150" height="26" rx="13" class="pill-ai"/>
+  <circle cx="1030" cy="39" r="4" fill="#D4A600"/>
+  <text x="1040" y="43" class="pill-text">AI + Script Craft</text>
+
+  <!-- Top Human Band -->
+  <rect x="36" y="88" width="1128" height="32" rx="8" fill="#FFF5F5" stroke="#F6D0D2" stroke-width="1"/>
+  <text x="52" y="108" class="lane-label" fill="#C93138">EDITOR-IN-CHIEF &amp; ART DIRECTOR — TASTE · VOICE · FINAL SIGN-OFF</text>
+
+  <!-- 5 Act Cards -->
+  <!-- Act 1 -->
+  <g transform="translate(36, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#1A1A1A"/>
+    <text x="16" y="30" class="card-num">ACT 01 · INGEST</text>
+    <text x="16" y="54" class="card-title">Preserve Raw Truth</text>
+    <text x="16" y="78" class="card-sub">Mirror raw Markdown &amp;</text>
+    <text x="16" y="95" class="card-sub">original-res photos as</text>
+    <text x="16" y="112" class="card-sub">read-only source of truth.</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">Curate raw archive</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Zero-rewrite mirror sync</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 244 234 L 262 234" class="arrow"/>
+  <polygon points="260,229 268,234 260,239" class="arrow-head"/>
+
+  <!-- Act 2 -->
+  <g transform="translate(267, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#E84047"/>
+    <text x="16" y="30" class="card-num">ACT 02 · SURVEY</text>
+    <text x="16" y="54" class="card-title">Survey &amp; Set Voice</text>
+    <text x="16" y="78" class="card-sub">Audit counts, authors &amp;</text>
+    <text x="16" y="95" class="card-sub">ratios before locking trim</text>
+    <text x="16" y="112" class="card-sub">size and visual rhythm.</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">Lock trim, voice &amp; grid</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Inventory &amp; gap report</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 475 234 L 493 234" class="arrow"/>
+  <polygon points="491,229 499,234 491,239" class="arrow-head"/>
+
+  <!-- Act 3 -->
+  <g transform="translate(498, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#F4D524"/>
+    <text x="16" y="30" class="card-num">ACT 03 · STRUCTURE</text>
+    <text x="16" y="54" class="card-title">Structured Weaving</text>
+    <text x="16" y="78" class="card-sub">Separate text, captions,</text>
+    <text x="16" y="95" class="card-sub">stable figure IDs, focus</text>
+    <text x="16" y="112" class="card-sub">&amp; Typst layout themes.</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">Pick hero shots &amp; quotes</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Typst multi-edition build</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 706 234 L 724 234" class="arrow"/>
+  <polygon points="722,229 730,234 722,239" class="arrow-head"/>
+
+  <!-- Act 4 -->
+  <g transform="translate(729, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#E84047"/>
+    <text x="16" y="30" class="card-num">ACT 04 · REVIEW</text>
+    <text x="16" y="54" class="card-title">Human-AI Proofing</text>
+    <text x="16" y="78" class="card-sub">Catch clipping, PPI &amp;</text>
+    <text x="16" y="95" class="card-sub">layout drift automatically;</text>
+    <text x="16" y="112" class="card-sub">review proofs visually.</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">Approve contact sheets</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Stable-ID diff &amp; rollback</text>
+  </g>
+
+  <!-- Arrow 4->5 -->
+  <path d="M 937 234 L 955 234" class="arrow"/>
+  <polygon points="953,229 961,234 953,239" class="arrow-head"/>
+
+  <!-- Act 5 -->
+  <g transform="translate(960, 136)">
+    <rect width="204" height="196" rx="12" class="card"/>
+    <rect width="204" height="5" rx="2.5" fill="#2E7D5B"/>
+    <text x="16" y="30" class="card-num" style="fill:#2E7D5B;">ACT 05 · RELEASE</text>
+    <text x="16" y="54" class="card-title">Reproducible Release</text>
+    <text x="16" y="78" class="card-sub">Ship interactive screen</text>
+    <text x="16" y="95" class="card-sub">PDF + print candidate</text>
+    <text x="16" y="112" class="card-sub">with SHA-256 manifest.</text>
+    <rect x="14" y="130" width="176" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">Press check &amp; publish</text>
+    <rect x="14" y="160" width="176" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Verify links &amp; checksums</text>
+  </g>
+
+  <!-- Bottom AI Band -->
+  <rect x="36" y="352" width="1128" height="36" rx="8" fill="#FEF9E2" stroke="#EDE0A2" stroke-width="1"/>
+  <text x="52" y="374" class="lane-label" fill="#7D6200">AUTOMATED SAFETY NET — READ-ONLY RAW ARCHIVE · STABLE FIGURE IDS · REVERSIBLE EDIT LEDGER · PDF REGRESSION</text>
+</svg>

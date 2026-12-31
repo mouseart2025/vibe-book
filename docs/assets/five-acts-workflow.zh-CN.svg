@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Vibe Book 造书五幕全景流程">
+  <defs>
+    <style>
+      .bg { fill: #FFFDF6; stroke: #E6E0D4; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 20px; font-weight: 700; fill: #1A1A1A; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #6B655E; }
+      .lane-label { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.5px; }
+      .card { fill: #FFFFFF; stroke: #E4DDD0; stroke-width: 1.2; }
+      .card-num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #E84047; }
+      .card-title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 16px; font-weight: 700; fill: #1A1A1A; }
+      .card-sub { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #5C5852; }
+      .pill-human { fill: #FFF0F0; stroke: #F4B8BA; stroke-width: 1; }
+      .pill-ai { fill: #FEF9E2; stroke: #EBD882; stroke-width: 1; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-size: 11.5px; font-weight: 600; fill: #1A1A1A; }
+      .arrow { stroke: #C9C1B4; stroke-width: 2; fill: none; }
+      .arrow-head { fill: #C9C1B4; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="418" rx="16" class="bg"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="title">造书五幕：人定审美与事实，AI 管编排与体检</text>
+  <text x="36" y="64" class="subtitle">每一幕独立可校验，原始素材永远只读，几十轮迭代依然可追溯、可回滚</text>
+
+  <!-- Legend -->
+  <rect x="866" y="26" width="136" height="26" rx="13" class="pill-human"/>
+  <circle cx="882" cy="39" r="4" fill="#E84047"/>
+  <text x="893" y="43" class="pill-text">人做审美与裁定</text>
+
+  <rect x="1014" y="26" width="150" height="26" rx="13" class="pill-ai"/>
+  <circle cx="1030" cy="39" r="4" fill="#D4A600"/>
+  <text x="1041" y="43" class="pill-text">AI 与脚本管执行</text>
+
+  <!-- Top Human Band -->
+  <rect x="36" y="88" width="1128" height="32" rx="8" fill="#FFF5F5" stroke="#F6D0D2" stroke-width="1"/>
+  <text x="52" y="109" class="lane-label" fill="#C93138">总编辑与艺术总监（人）—— 定开本、定文风、审人物合影、做最终拍板</text>
+
+  <!-- Act 1 -->
+  <g transform="translate(36, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#1A1A1A"/>
+    <text x="16" y="30" class="card-num">ACT 01 · INGEST</text>
+    <text x="16" y="54" class="card-title">第一幕 · 原样封存</text>
+    <text x="16" y="78" class="card-sub">原始笔记与未压缩原图</text>
+    <text x="16" y="96" class="card-sub">只读归档，绝不让 AI</text>
+    <text x="16" y="114" class="card-sub">在第一步顺手改写记忆。</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">划定原始素材范围</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">零改写只读镜像同步</text>
+  </g>
+
+  <path d="M 244 234 L 262 234" class="arrow"/>
+  <polygon points="260,229 268,234 260,239" class="arrow-head"/>
+
+  <!-- Act 2 -->
+  <g transform="translate(267, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#E84047"/>
+    <text x="16" y="30" class="card-num">ACT 02 · SURVEY</text>
+    <text x="16" y="54" class="card-title">第二幕 · 盘点定调</text>
+    <text x="16" y="78" class="card-sub">先看清字数、作者与图</text>
+    <text x="16" y="96" class="card-sub">片比例全貌，再由人锁</text>
+    <text x="16" y="114" class="card-sub">定开本、行距与文风。</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">拍板开本与视觉底线</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">自动输出全量体检报告</text>
+  </g>
+
+  <path d="M 475 234 L 493 234" class="arrow"/>
+  <polygon points="491,229 499,234 491,239" class="arrow-head"/>
+
+  <!-- Act 3 -->
+  <g transform="translate(498, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#F4D524"/>
+    <text x="16" y="30" class="card-num">ACT 03 · STRUCTURE</text>
+    <text x="16" y="54" class="card-title">第三幕 · 结构编织</text>
+    <text x="16" y="78" class="card-sub">正文、图注、稳定图 ID、</text>
+    <text x="16" y="96" class="card-sub">焦点坐标与主题解耦，</text>
+    <text x="16" y="114" class="card-sub">一源长出电子与印前版。</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">精选主图与人物金句</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">Typst 多版本自动编译</text>
+  </g>
+
+  <path d="M 706 234 L 724 234" class="arrow"/>
+  <polygon points="722,229 730,234 722,239" class="arrow-head"/>
+
+  <!-- Act 4 -->
+  <g transform="translate(729, 136)">
+    <rect width="206" height="196" rx="12" class="card"/>
+    <rect width="206" height="5" rx="2.5" fill="#E84047"/>
+    <text x="16" y="30" class="card-num">ACT 04 · REVIEW</text>
+    <text x="16" y="54" class="card-title">第四幕 · 人机共审</text>
+    <text x="16" y="78" class="card-sub">脚本自动拦截截断、白</text>
+    <text x="16" y="96" class="card-sub">缝、低 PPI 与掉图；人</text>
+    <text x="16" y="114" class="card-sub">只需看对照印样裁定。</text>
+    <rect x="14" y="130" width="178" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">看改前改后印样拍板</text>
+    <rect x="14" y="160" width="178" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">稳定 ID 回归与可回滚</text>
+  </g>
+
+  <path d="M 937 234 L 955 234" class="arrow"/>
+  <polygon points="953,229 961,234 953,239" class="arrow-head"/>
+
+  <!-- Act 5 -->
+  <g transform="translate(960, 136)">
+    <rect width="204" height="196" rx="12" class="card"/>
+    <rect width="204" height="5" rx="2.5" fill="#2E7D5B"/>
+    <text x="16" y="30" class="card-num" style="fill:#2E7D5B;">ACT 05 · RELEASE</text>
+    <text x="16" y="54" class="card-title">第五幕 · 交付仪式</text>
+    <text x="16" y="78" class="card-sub">输出可点链接电子版与</text>
+    <text x="16" y="96" class="card-sub">出血印前候选版，附完</text>
+    <text x="16" y="114" class="card-sub">整校验指纹与印厂边界。</text>
+    <rect x="14" y="130" width="176" height="24" rx="6" class="pill-human"/>
+    <text x="24" y="146" class="pill-text">纸面打样与正式发布</text>
+    <rect x="14" y="160" width="176" height="24" rx="6" class="pill-ai"/>
+    <text x="24" y="176" class="pill-text">链接复检与 SHA-256</text>
+  </g>
+
+  <!-- Bottom AI Band -->
+  <rect x="36" y="352" width="1128" height="36" rx="8" fill="#FEF9E2" stroke="#EDE0A2" stroke-width="1"/>
+  <text x="52" y="375" class="lane-label" fill="#7D6200">自动化安全网（AI + 确定性脚本）—— 只读原稿保护 · 稳定图片 ID · 可回滚修改台账 · 跨版本零重排回归</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="从荒野原始档案到双版本成书数据图">
+  <defs>
+    <style>
+      .bg { fill: #FFFDF6; stroke: #E6E0D4; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 19px; font-weight: 700; fill: #1A1A1A; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 12.5px; fill: #6B655E; }
+      .box { fill: #FFFFFF; stroke: #E4DDD0; stroke-width: 1.3; }
+      .big { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 26px; font-weight: 800; fill: #1A1A1A; }
+      .big-red { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 26px; font-weight: 800; fill: #E84047; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #5C5852; }
+      .tag { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 11px; font-weight: 700; }
+      .head { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 15px; font-weight: 700; fill: #1A1A1A; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="378" rx="16" class="bg"/>
+  <text x="36" y="40" class="title">一套原始档案，如何长出两本形态各异的书？</text>
+  <text x="36" y="61" class="sub">《生而荒野：柴火基地车车长日记》真实生产规模 —— 207 天 · 28 省 · 70 城 · 32,712 公里 · 108 场公益工作坊</text>
+
+  <!-- Left: Raw Archive -->
+  <g transform="translate(36, 86)">
+    <rect width="310" height="256" rx="14" class="box"/>
+    <rect width="310" height="6" rx="3" fill="#1A1A1A"/>
+    <text x="20" y="34" class="tag" fill="#5C5852">只读原始矿山（RAW ARCHIVE）</text>
+    <text x="20" y="60" class="head">语雀日记库与现场原片</text>
+
+    <rect x="20" y="78" width="270" height="72" rx="10" fill="#FAF7F0"/>
+    <text x="36" y="112" class="big">178</text>
+    <text x="108" y="109" class="head">篇原始车长日记</text>
+    <text x="36" y="135" class="label">三位接力车长不同深夜写就，原样封存</text>
+
+    <rect x="20" y="162" width="270" height="72" rx="10" fill="#FAF7F0"/>
+    <text x="36" y="196" class="big">3,499</text>
+    <text x="136" y="193" class="head">张未压缩原图</text>
+    <text x="36" y="219" class="label">含横拍/竖拍/航拍/拼图，先体检再准入</text>
+  </g>
+
+  <!-- Center: Structured Hub -->
+  <path d="M 348 214 L 392 214" stroke="#C9C1B4" stroke-width="2.5" fill="none"/>
+  <polygon points="389,208 399,214 389,220" fill="#C9C1B4"/>
+
+  <g transform="translate(402, 134)">
+    <rect width="236" height="160" rx="14" fill="#FEF9E2" stroke="#EBD882" stroke-width="1.5"/>
+    <text x="118" y="34" text-anchor="middle" class="tag" fill="#7D6200">VIBE BOOK 中枢</text>
+    <text x="118" y="60" text-anchor="middle" class="head">结构化书稿 + Typst</text>
+    <text x="118" y="88" text-anchor="middle" class="label">稳定图片 ID · 构图焦点 focus</text>
+    <text x="118" y="108" text-anchor="middle" class="label">正文与版式彻底解耦</text>
+    <text x="118" y="128" text-anchor="middle" class="label">四道自动门禁 + 印样共审</text>
+    <rect x="38" y="138" width="160" height="4" rx="2" fill="#E84047"/>
+  </g>
+
+  <!-- Branch Arrows -->
+  <path d="M 638 190 C 674 190, 674 146, 706 146" stroke="#E84047" stroke-width="2.2" fill="none"/>
+  <polygon points="703,140 713,146 703,152" fill="#E84047"/>
+
+  <path d="M 638 238 C 674 238, 674 282, 706 282" stroke="#2E7D5B" stroke-width="2.2" fill="none"/>
+  <polygon points="703,276 713,282 703,288" fill="#2E7D5B"/>
+
+  <!-- Right Top: Complete Electronic Edition -->
+  <g transform="translate(716, 86)">
+    <rect width="448" height="120" rx="14" class="box"/>
+    <rect width="6" height="120" rx="3" fill="#E84047"/>
+    <text x="22" y="28" class="tag" fill="#E84047">分支 A · 完整互动电子纪念册（已公开）</text>
+    <text x="22" y="64" class="big-red">488</text>
+    <text x="84" y="62" class="label">页 / 8 卷</text>
+    <text x="164" y="64" class="big">925</text>
+    <text x="224" y="62" class="label">正文图位</text>
+    <text x="304" y="64" class="big">589</text>
+    <text x="364" y="62" class="label">可点链接</text>
+    <text x="22" y="96" class="label">314,903 字 · 178 站全收录 · 59 书签 · 对页镜像页码 · 封底双二维码</text>
+  </g>
+
+  <!-- Right Bottom: Condensed Print Candidate -->
+  <g transform="translate(716, 222)">
+    <rect width="448" height="120" rx="14" class="box"/>
+    <rect width="6" height="120" rx="3" fill="#2E7D5B"/>
+    <text x="22" y="28" class="tag" fill="#2E7D5B">分支 B · 精编印前候选版（纸质探索）</text>
+    <text x="22" y="64" class="big" style="fill:#2E7D5B;">278</text>
+    <text x="84" y="62" class="label">页 / 8 卷</text>
+    <text x="164" y="64" class="big">451</text>
+    <text x="224" y="62" class="label">正文图位</text>
+    <text x="304" y="64" class="big">98.4%</text>
+    <text x="394" y="62" class="label">≥300 ppi</text>
+    <text x="22" y="96" class="label">444 图位 ≥300 ppi · 0 图位低于 240 ppi · 534 链接 · 跨页信息图回归全绿</text>
+  </g>
+</svg>

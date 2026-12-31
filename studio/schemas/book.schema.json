@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vibe Book Manifest",
+  "type": "object",
+  "required": ["title", "trim", "theme", "entries"],
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "trim": {
+      "type": "object",
+      "required": ["width_mm", "height_mm"],
+      "properties": {
+        "width_mm": { "type": "number", "default": 240 },
+        "height_mm": { "type": "number", "default": 180 }
+      }
+    },
+    "theme": { "type": "string", "default": "field-notes" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "location", "headline", "body"],
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string" },
+          "location": { "type": "string" },
+          "headline": { "type": "string" },
+          "body": { "type": "array", "items": { "type": "string" } },
+          "pull_quote": { "type": "string" },
+          "source_url": { "type": "string", "format": "uri" },
+          "figures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["figure_id", "src", "caption"],
+              "properties": {
+                "figure_id": { "type": "string" },
+                "src": { "type": "string" },
+                "caption": { "type": "string" },
+                "focus": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.5 },
+                "keep_full": { "type": "boolean", "default": false }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

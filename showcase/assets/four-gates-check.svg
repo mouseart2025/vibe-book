@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Vibe Book 四道自动质检门禁">
+  <defs>
+    <style>
+      .bg { fill: #FFFDF6; stroke: #E6E0D4; stroke-width: 1.5; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 19px; font-weight: 700; fill: #1A1A1A; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 12.5px; fill: #6B655E; }
+      .card { fill: #FFFFFF; stroke: #E4DDD0; stroke-width: 1.3; }
+      .g-num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 800; fill: #FFFFFF; }
+      .c-title { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 15px; font-weight: 700; fill: #1A1A1A; }
+      .item { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 12px; fill: #4A4640; }
+      .stop-box { fill: #FFF2F2; stroke: #F4C2C4; stroke-width: 1; }
+      .stop-txt { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 600; fill: #B4232A; }
+      .pass-box { fill: #EEF8F2; stroke: #B5DFC7; stroke-width: 1; }
+      .pass-txt { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", sans-serif; font-size: 11.5px; font-weight: 600; fill: #1F6849; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="388" rx="16" class="bg"/>
+  <text x="36" y="40" class="title">四道自动门禁：为什么几十轮 AI 修订不会“改崩”？</text>
+  <text x="36" y="61" class="sub">把枯燥的机械核对交给确定性脚本，任何一道亮红灯即阻断合版；人只把精力花在审美与事实裁定上</text>
+
+  <!-- Gate 1 -->
+  <g transform="translate(36, 86)">
+    <rect width="264" height="270" rx="14" class="card"/>
+    <rect x="16" y="16" width="76" height="22" rx="11" fill="#1A1A1A"/>
+    <text x="54" y="31" text-anchor="middle" class="g-num">GATE 01</text>
+    <text x="16" y="64" class="c-title">素材入库与构图体检</text>
+    <text x="16" y="92" class="item">• EXIF 物理旋正，杜绝横倒图</text>
+    <text x="16" y="114" class="item">• 自动拦截微信白缝/九宫格拼图</text>
+    <text x="16" y="136" class="item">• 计算图框裁切损失与有效 PPI</text>
+    <text x="16" y="158" class="item">• 竖图合影自动启用防切头保护</text>
+    <rect x="16" y="182" width="232" height="32" rx="7" class="stop-box"/>
+    <text x="26" y="202" class="stop-txt">红灯阻断：裁切损失 &gt;48% 或拼图</text>
+    <rect x="16" y="222" width="232" height="32" rx="7" class="pass-box"/>
+    <text x="26" y="242" class="pass-txt">绿灯放行：focus=0.35 / keep_full</text>
+  </g>
+
+  <path d="M 302 220 L 320 220" stroke="#C9C1B4" stroke-width="2.2" fill="none"/>
+  <polygon points="318,215 326,220 318,225" fill="#C9C1B4"/>
+
+  <!-- Gate 2 -->
+  <g transform="translate(324, 86)">
+    <rect width="264" height="270" rx="14" class="card"/>
+    <rect x="16" y="16" width="76" height="22" rx="11" fill="#E84047"/>
+    <text x="54" y="31" text-anchor="middle" class="g-num">GATE 02</text>
+    <text x="16" y="64" class="c-title">PDF 实测与互动验收</text>
+    <text x="16" y="92" class="item">• 直接解析编译后的 PDF 物理坐标</text>
+    <text x="16" y="114" class="item">• 扫描正文截断与越界文字 span</text>
+    <text x="16" y="136" class="item">• 核验嵌入字体、书签与外链完整</text>
+    <text x="16" y="158" class="item">• 核对所有必需章节与站点卡存在</text>
+    <rect x="16" y="182" width="232" height="32" rx="7" class="stop-box"/>
+    <text x="26" y="202" class="stop-txt">红灯阻断：正文截断或链接丢失</text>
+    <rect x="16" y="222" width="232" height="32" rx="7" class="pass-box"/>
+    <text x="26" y="242" class="pass-txt">绿灯放行：0 截断 · 链接全通</text>
+  </g>
+
+  <path d="M 590 220 L 608 220" stroke="#C9C1B4" stroke-width="2.2" fill="none"/>
+  <polygon points="606,215 614,220 606,225" fill="#C9C1B4"/>
+
+  <!-- Gate 3 -->
+  <g transform="translate(612, 86)">
+    <rect width="264" height="270" rx="14" class="card"/>
+    <rect x="16" y="16" width="76" height="22" rx="11" fill="#D4A600"/>
+    <text x="54" y="31" text-anchor="middle" class="g-num">GATE 03</text>
+    <text x="16" y="64" class="c-title">跨版本稳定 ID 回归</text>
+    <text x="16" y="92" class="item">• 每张图以稳定 ID 而非页码为键</text>
+    <text x="16" y="114" class="item">• 增删页时验证后续是否精确顺延</text>
+    <text x="16" y="136" class="item">• 逐页比对未改动页面的正文与图框</text>
+    <text x="16" y="158" class="item">• 内容改动后旧人工裁定自动失效</text>
+    <rect x="16" y="182" width="232" height="32" rx="7" class="stop-box"/>
+    <text x="26" y="202" class="stop-txt">红灯阻断：意外串页或隐性丢图</text>
+    <rect x="16" y="222" width="232" height="32" rx="7" class="pass-box"/>
+    <text x="26" y="242" class="pass-txt">绿灯放行：预期外差异 = 0</text>
+  </g>
+
+  <path d="M 878 220 L 896 220" stroke="#C9C1B4" stroke-width="2.2" fill="none"/>
+  <polygon points="894,215 902,220 894,225" fill="#C9C1B4"/>
+
+  <!-- Gate 4 -->
+  <g transform="translate(900, 86)">
+    <rect width="264" height="270" rx="14" class="card"/>
+    <rect x="16" y="16" width="76" height="22" rx="11" fill="#2E7D5B"/>
+    <text x="54" y="31" text-anchor="middle" class="g-num">GATE 04</text>
+    <text x="16" y="64" class="c-title">高清印样与人眼终审</text>
+    <text x="16" y="92" class="item">• 自动拼合本轮改动页改前改后对照</text>
+    <text x="16" y="114" class="item">• 人工复核人物表情、图注与呼吸感</text>
+    <text x="16" y="136" class="item">• 交付副本逐字节校验 + SHA-256</text>
+    <text x="16" y="158" class="item">• 明确标注 CMYK 与印厂打样边界</text>
+    <rect x="16" y="182" width="232" height="32" rx="7" class="stop-box"/>
+    <text x="26" y="202" class="stop-txt">未过审：一键按台账回滚修改</text>
+    <rect x="16" y="222" width="232" height="32" rx="7" class="pass-box"/>
+    <text x="26" y="242" class="pass-txt">签字封版：可追溯交付母版</text>
+  </g>
+</svg>

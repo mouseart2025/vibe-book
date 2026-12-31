@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vibe Book Reversible Figure Edit Plan",
+  "type": "object",
+  "required": ["plan_id", "created_at", "operations"],
+  "properties": {
+    "plan_id": { "type": "string" },
+    "created_at": { "type": "string" },
+    "summary": { "type": "string" },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["figure_id", "field", "expected_old_value", "new_value", "reason"],
+        "properties": {
+          "figure_id": { "type": "string" },
+          "field": { "enum": ["src", "caption", "focus", "keep_full"] },
+          "expected_old_value": {},
+          "new_value": {},
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

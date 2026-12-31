@@ -1,0 +1,7 @@
+# Third-Party Notices & Licensing
+
+- **Code (`studio/`)**: Licensed under the MIT License (see `LICENSE`).
+- **Methodology & Making-Of Guides (`craft/`, `showcase/`)**: Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **Typst Engine**: Vibe Book targets [Typst](https://github.com/typst/typst), an open-source typesetting engine licensed under Apache-2.0. Typst is not bundled in this repository.
+- **Visual Assets & Starter Media**: Individually tracked and licensed in `ASSETS.md`.
+- **External Showcase PDF**: Links to *Born Wild: Chaihuo AI Basecamp Captain's Diary* (`MCV_Captains_Diary_Complete.pdf`) are provided for public reading and inspiration; its underlying diary text, photographs, and partner logos remain the property of their respective creators and are not covered by this repository's MIT license.

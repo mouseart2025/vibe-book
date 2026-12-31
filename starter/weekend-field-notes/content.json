@@ -1,0 +1,71 @@
+{
+  "title": "Weekend Field Notes",
+  "subtitle": "A 48-Hour Coastal Walk — Starter Sample for Vibe Book",
+  "meta": "VIBE BOOK STARTER · 240 × 180 MM · CC0 ORIGINAL DEMO",
+  "cover_img": "figures/cover-coast.svg",
+  "entries": [
+    {
+      "id": "day-01-morning",
+      "date": "Day 01 · 07:30",
+      "location": "Harbor Pier",
+      "headline": "Start With Raw Notes, Never a Blank Canvas",
+      "body": [
+        "Every book begins as a messy folder of field notes and unedited photographs. The first rule of Vibe Book is restraint: keep your original notes read-only so you never lose the texture of the moment.",
+        "Notice the mirrored folio at the bottom corners of this spread—even pages place the red page number on the outer left, odd pages on the outer right, just like a real printed photo book."
+      ],
+      "pull_quote": "Keep the raw truth untouched; let structure and taste do the heavy lifting.",
+      "source_url": "https://github.com/mouseart2025/vibe-book",
+      "figures": [
+        {
+          "figure_id": "FIG-001",
+          "src": "figures/fig-01-harbor.svg",
+          "caption": "Morning light over the harbor — each figure carries a stable ID (FIG-001) so cross-version diffs never lose track.",
+          "focus": 0.5,
+          "keep_full": false
+        }
+      ]
+    },
+    {
+      "id": "day-01-afternoon",
+      "date": "Day 01 · 15:20",
+      "location": "Ridge Trail",
+      "headline": "One Structured Manuscript, Multiple Editions",
+      "body": [
+        "Because content, captions, stable figure IDs, and Typst themes live in separate layers, you can compile an interactive digital edition with clickable source links and a condensed print-candidate edition from the exact same JSON.",
+        "Click the red pill at the top right of this column in any PDF viewer to jump straight back to the original source."
+      ],
+      "pull_quote": "Separate what you said from how it is typeset, and revisions stop being terrifying.",
+      "source_url": "https://github.com/mouseart2025/vibe-book",
+      "figures": [
+        {
+          "figure_id": "FIG-002",
+          "src": "figures/fig-02-ridge.svg",
+          "caption": "The ridge trail in late afternoon — locked 9pt/1.75x leading and a 10mm center gutter preserve calm breathing room.",
+          "focus": 0.35,
+          "keep_full": false
+        }
+      ]
+    },
+    {
+      "id": "day-02-dusk",
+      "date": "Day 02 · 18:45",
+      "location": "Lighthouse Point",
+      "headline": "Human Taste in Charge, AI Checking Every Seam",
+      "body": [
+        "Across dozens of revisions, scripts check text overflow, broken links, effective image PPI, and layout shifts—while you spend your energy reviewing clean contact-sheet proofs and making editorial decisions.",
+        "Swap these demo entries with your own Markdown notes and photos, hand craft/AGENTS.md to your AI assistant, and build your first book in fifteen minutes."
+      ],
+      "pull_quote": "Let machines guard the seams so humans can focus on the story.",
+      "source_url": "https://github.com/mouseart2025/vibe-book",
+      "figures": [
+        {
+          "figure_id": "FIG-003",
+          "src": "figures/fig-03-lighthouse.svg",
+          "caption": "Dusk at Lighthouse Point — ready for screen sharing or press-check preparation.",
+          "focus": 0.5,
+          "keep_full": false
+        }
+      ]
+    }
+  ]
+}
